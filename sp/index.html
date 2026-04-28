@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spectrum</title>
+    <link rel='stylesheet' href='main.css'>
+</head>
+<body>
+    
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="logo">Spectrum Support</div>
+
+  <div class="nav-links">
+    <a href="#about">About Us</a>
+    <a href="#mission">Mission</a>
+    <a href="#contact">Contact</a>
+    <a href="#donate" class="donate-btn">
+      <span class="heart">❤</span> Donate
+    </a>
+  </div>
+</nav>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #ffffff;
+  border-bottom: 1px solid #eaeaea;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* LOGO */
+.logo {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #222;
+}
+
+/* LINKS */
+.nav-links {
+  display: flex;
+  align-items: center;
+}
+
+.nav-links a {
+  margin-left: 25px;
+  text-decoration: none;
+  color: #555;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: all 0.25s ease;
+}
+
+.nav-links a:hover {
+  color: #000;
+}
+
+/* DONATE BUTTON */
+.donate-btn {
+  background: #ff4d4d;
+  color: #fff !important;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.donate-btn:hover {
+  background: #e60023;
+  transform: translateY(-2px);
+}
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* CONTAINERS */
+.container-half-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.container-half-text {
+  padding: 40px;
+}
+
+.section-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  padding: 40px 5%;
+  gap: 30px;
+}
+
+.container-half-image,
+.container-half-text {
+  flex: 1 1 45%;
+}
+
+/* TEXT */
+h1, h2, h3, h4 {
+  margin-bottom: 15px;
+}
+
+.text-white {
+  color: #fff;
+}
+
+.h1-white {
+  font-size: 48px;
+  font-weight: bold;
+}
+
+.text-large {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+/* BUTTONS */
+.button-orange {
+  display: inline-block;
+  padding: 12px 24px;
+  background: #ff6a00;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+  margin-top: 15px;
+  transition: 0.3s;
+}
+
+.button-orange:hover {
+  background: #e65c00;
+}
+
+.button-white {
+  display: inline-block;
+  padding: 12px 24px;
+  background: #fff;
+  color: #333;
+  border-radius: 6px;
+  text-decoration: none;
+  margin-top: 15px;
+}
+
+/* SLIDER */
+.section-slideshow {
+  position: relative;
+  overflow: hidden;
+}
+
+.w-slide {
+  min-height: 400px;
+  display: flex;
+  align-items: center;
+  padding: 40px;
+  background-size: cover;
+  background-position: center;
+}
+
+.home-slide1 { background: #222; }
+.home-slide2 { background: #444; }
+.home-slide3 { background: #666; }
+.home-slide4 { background: #888; }
+
+.slider-text-container {
+  max-width: 600px;
+}
+
+/* GRID IMPACT */
+.grid-impact {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 40px 5%;
+}
+
+.container-text-overlay {
+  background: rgba(255,255,255,0.9);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* FULL WIDTH IMAGE SECTIONS */
+.section-full-width-image {
+  padding: 60px 5%;
+  background: #f4f4f4;
+}
+
+/* CENTER CONTENT */
+.center-content {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+/* BADGES */
+.badge-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.badge-container img {
+  max-width: 120px;
+}
+
+/* FOOTER */
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  background: #222;
+  color: #fff;
+  padding: 40px 5%;
+}
+
+.footer-column {
+  flex: 1 1 200px;
+}
+
+.footer-link {
+  display: block;
+  color: #ccc;
+  text-decoration: none;
+  margin-bottom: 8px;
+}
+
+.footer-link:hover {
+  color: #fff;
+}
+
+.footer-legal {
+  text-align: center;
+  padding: 20px;
+  background: #111;
+  color: #aaa;
+  font-size: 14px;
+}
+
+/* INSTAGRAM */
+.section-instagram {
+  padding: 50px 5%;
+  text-align: center;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .section-banner {
+    flex-direction: column;
+  }
+
+  .h1-white {
+    font-size: 32px;
+  }
+
+  .footer-container {
+    flex-direction: column;
+  }
+}
+.split-container {
+  position: relative; /* important for positioning the heart */
+  display: flex;
+  width: 100%;
+  height: 300px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.left-side, .right-side {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.left-side {
+  background: linear-gradient(135deg, #ff8c00, #ff5e00);
+  color: white;
+}
+
+.right-side {
+  background: #ffffff;
+  color: #333;
+  border-left: 5px solid #ff8c00;
+}
+
+/* Heart popup */
+.heart-popup {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0);
+  background: #ff5e00;
+  color: white;
+  padding: 20px 25px;
+  border-radius: 50%;
+  text-align: center;
+  font-weight: bold;
+  font-size: 1rem;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  transition: transform 0.4s ease;
+}
+
+/* Show animation */
+.heart-popup.show {
+  transform: translate(-50%, -50%) scale(1);
+}
+
+/* Optional heart shape effect */
+.heart-popup::before {
+  content: "❤";
+  display: block;
+  font-size: 1.5rem;
+  margin-bottom: 5px;
+}
+
+/* Container with diagonal split */
+.playground-container {
+  position: relative;
+  min-height: 450px;
+  font-family: 'Segoe UI', sans-serif;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+/* Diagonal orange layer */
+.playground-container::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg, #ff8c00 40%, transparent 40%);
+  z-index: 1;
+}
+
+/* Background image */
+.playground-bg {
+  position: absolute;
+  inset: 0;
+  background: url("https://images.unsplash.com/photo-1588072432836-e10032774350?q=80&w=1200") center/cover no-repeat;
+  z-index: 0;
+}
+
+/* Soft overlay */
+.playground-bg::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(255,255,255,0.7);
+}
+
+/* Content */
+.playground-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+/* Title */
+.playground-title {
+  font-size: 2.2rem;
+  font-weight: bold;
+  color: #ff5e00;
+  margin-bottom: 30px;
+}
+
+/* Image row */
+.image-row {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+/* Card */
+.person {
+  text-align: center;
+}
+
+/* Image circle */
+.person-card {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 4px solid #ff8c00;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+  margin-bottom: 10px;
+}
+
+.person-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Role text */
+.role {
+  font-weight: bold;
+  color: #333;
+}
+
+/* FUN DOODLES */
+.icon {
+  position: absolute;
+  font-size: 1.6rem;
+  animation: float 4s ease-in-out infinite;
+  z-index: 3;
+}
+
+.icon.heart { top: 15%; left: 8%; }
+.icon.sparkle { top: 10%; right: 12%; }
+.icon.smile { bottom: 15%; left: 15%; }
+.icon.star { bottom: 10%; right: 10%; }
+
+@keyframes float {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-12px) rotate(8deg); }
+}
+
+
+/* Section container */
+.video-section {
+  position: relative;
+  height: 500px;
+  overflow: hidden;
+}
+
+/* Video styling */
+.video-section video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Dark overlay for readability */
+.video-section::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+}
+
+/* Text overlay */
+.video-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  text-align: center;
+  z-index: 2;
+  padding: 20px;
+}
+
+/* Title */
+.video-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+/* Quote */
+.video-quote {
+  font-size: 1.2rem;
+  max-width: 600px;
+  line-height: 1.6;
+  opacity: 0.95;
+}
+
+/* Optional button */
+.cta-btn {
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: #ff8c00;
+  border: none;
+  color: white;
+  font-weight: bold;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+.cta-btn:hover {
+  background: #ff5e00;
+}
+
+</style>
+
+
+<!DOCTYPE html>
+  </style>
+   <div aria-live="polite">
+    <button type="button" data-w-bg-video-control="true" aria-controls="cb41bc24-c87e-8642-f000-d5a3f90a8d91-video" class="w-backgroundvideo-backgroundvideoplaypausebutton w-background-video--control"><span><img src="https://cdn.prod.website-files.com/5dc9b504aa4ac344e9872359/63448879f43d460d6d73ad92_Pause%20button.svg" alt="Pause video"/>
+    </span><span hidden=""><img src="https://cdn.prod.website-files.com/5dc9b504aa4ac344e9872359/634488797181d2d695816fa1_Play%20button.svg" alt="Play video"/></span></button>
+    </div>
+  </div>
+  <div class="split-container">
+    <div class="left-side">Changing Lives</div>
+    <div class="right-side">Building Futures</div>
+
+    <div class="heart-popup" id="heartPopup">
+      Donate Now
+    </div>
+  </div>
+
+  <!-- JavaScript goes here -->
+  <script>
+    window.addEventListener("load", function () {
+      const heart = document.getElementById("heartPopup");
+
+      setTimeout(() => {
+        heart.classList.add("show");
+      }, 1000);
+    });
+  </script>
+</div>
+  <div class="video-section">
+
+  <!-- Video -->
+  <video autoplay loop muted playsinline>
+    <source src="https://cdn.prod.website-files.com/5dc9b504aa4ac344e9872359/6345bd968ec77b8c8bd4d0db_home video-v21-transcode.mp4">
+    <source src="https://cdn.prod.website-files.com/5dc9b504aa4ac344e9872359/6345bd968ec77b8c8bd4d0db_home video-v21-transcode.webm">
+  </video>
+
+  <!-- Overlay Content -->
+  <div class="video-content">
+    <div class="video-title">A Charity Drive That Changes Lives</div>
+    
+    <div class="video-quote">
+      “A single act of kindness can spark a lifetime of hope. 
+      Together, we’re not just giving — we’re rebuilding dreams, 
+      restoring dignity, and creating futures.”
+    </div>
+
+    <button class="cta-btn">Donate Now</button>
+  </div>
+
+</div>
+  <div class="w-dyn-list">
+    <div role="list" class="w-dyn-items">
+      <div role="listitem" class="section-banner w-clearfix w-dyn-item">
+        <div class="container-half-image"><img sizes="(max-width: 1890px) 100vw, 1890px" srcset="https://cdn.prod.website-files.com/5dc9b504aa4ac344e9872359/619cb0e9f64bfb62afc322b9_Lunchbox%20August%202021%20NW_FreeStateHR-8-p-1080.jpeg 1080w, https://cdn.prod.website-files.com/5dc9b504aa4ac344e9872359/619cb0e9f64bfb62afc322b9_Lunchbox%20August%202021%20NW_FreeStateHR-8-p-1600.jpeg 1600w, https://cdn.prod.website-files.com/5dc9b504aa4ac344e9872359/619cb0e9f64bfb62afc322b9_Lunchbox%20August%202021%20NW_FreeStateHR-8.jpg 1890w" alt="" src="https://cdn.prod.website-files.com/5dc9b504aa4ac344e9872359/619cb0e9f64bfb62afc322b9_Lunchbox%20August%202021%20NW_FreeStateHR-8.jpg"/>
+        </div>
+        <div class="container-half-text align-left"><h4 class="margin-bottom-16">County School Nutrition Pilot</h4>
+            <p>Together with our long-term funding partner, Shoprite Checkers, Lunchbox Fund is piloting a pre-school nutrition program in five early childhood development centres outside Nairobi and Mombasa, Kenya.
+
+Like many parts of the region, reductions in international aid support and economic pressures affecting key industries have contributed to growing food insecurity among vulnerable households. Our intention is to attract 250 children to small pre-schools to prepare them for entry into primary school, while also providing a daily meal as both fuel for learning and an incentive for parents to keep children enrolled.
+
+Each child will receive a bowl of hot, micronutrient-enriched porridge on arrival—often their first meal of the day. Schools will be supported with education provision by the Early Care Foundation, ensuring that quality nutrition is matched with quality early learning.
+
+This holistic approach is designed to improve both educational readiness and overall health outcomes. The pilot is set to run from August 2025 to December 2026.</p>
+          <a href="https://www.thelunchboxfund.org/donate" class="button-orange w-button">DONATE NOW</a></div>
+        </div>
+      </div>
+    </div>
+    <div data-delay="5000" data-animation="slide" class="section-slideshow w-slider" data-autoplay="true" data-easing="ease" data-hide-arrows="false" data-disable-swipe="false" data-autoplay-limit="0" data-nav-spacing="4" data-duration="500" data-infinite="true">
+      <div class="w-slider-mask">
+        <div class="home-slide1 w-slide">
+          <div class="slider-text-container"><h1 class="h1-white text-left-align">100%</h1>
+            <h4 class="text-white">of all donations and grants go directly to food, logistics and monitoring costs. Spectrumsupports&#x27;s core staff salaries and day-to-day operating expenses are funded by a Lunchbox Fund Trustee.</h4>
+          </div>
+        </div>
+        <div class="home-slide2 w-slide">
+          <div class="slider-text-container"><h1 class="h1-white text-left-align">Why Nutrition?</h1>
+            <h4 class="text-white">School nutrition programs offer the assurance of a daily, nourishing meal to needy school and pre-school children in vulnerable South African communities. We’re uncompromising in ensuring the delivery of nutritionally high-value, delicious meals.</h4>
+            <a href="/why-nutrition" class="button-white w-button">Learn More</a>
+          </div>
+        </div>
+       <div class="playground-container">
+
+<!-- Background -->
+     <div class="playground-bg"></div>
+
+     <!-- Doodles -->
+  <div class="icon heart">💖</div>
+  <div class="icon sparkle">✨</div>
+  <div class="icon smile">😊</div>
+  <div class="icon star">🌟</div>
+
+  <!-- Content -->
+  <div class="playground-content">
+    <div class="playground-title">
+      Changing Lives • Building Futures
+    </div>
+
+    <div class="image-row">
+
+      <div class="person">
+        <div class="person-card">
+          <img src="https://randomuser.me/api/portraits/men/75.jpg">
+        </div>
+        <div class="role">Founder</div>
+      </div>
+
+      <div class="person">
+        <div class="person-card">
+          <img src="https://randomuser.me/api/portraits/women/65.jpg">
+        </div>
+        <div class="role">CEO</div>
+      </div>
+
+      <div class="person">
+        <div class="person-card">
+          <img src="https://randomuser.me/api/portraits/men/22.jpg">
+        </div>
+        <div class="role">Operations Manager</div>
+      </div>
+
+    </div>
+    </div>
+
+   </div>
+        <div class="home-slide4 w-slide">
+          <div class="slider-text-container"><h1 class="h1-white text-left-align">Feeding Kids</h1>
+            <h4 class="text-white">School nutrition programs are proven to improve health, development, and learning among children in under resourced communities, in which poor nutrition is a major education barrier.<br/></h4>
+          </div>
+        </div>
+      </div>
+      <div class="slideshow-arrow w-slider-arrow-left">
+        <div class="w-icon-slider-left">
+       </div>
+      </div>
+      <div class="slideshow-arrow w-slider-arrow-right">
+        <div class="w-icon-slider-right">
+        </div>
+      </div>
+      <div class="w-slider-nav w-round">
+        </div>
+      </div>
+      <div class="section-full-width-image home-1">
+        <div class="w-layout-grid grid-impact">
+          <div class="container-text-overlay overlay-white"><h2>School Nutrition<br/>2025</h2>
+            <p class="text-large">2,023 schools</p><p class="text-large">132,000 children</p><p class="text-large">24,6 million meals<br/></p>
+            <p class="text-large">104 Food Mamas</p>
+          </div>
+          <div class="container-text-overlay overlay-white"><h2>Geographic Impact<br/></h2>
+            <p class="text-large">South Africa<br/></p><p class="text-large">Mozambique<br/></p>
+            <p class="text-large">Lesotho<br/></p><p class="text-large">Malawi<br/></p><div class="section">
+            </div>
+          </div>
+          <div class="container-text-overlay overlay-white"><h2>Relief Feeding<br/>2020-2025</h2>
+            <p class="text-large">956,123 beneficiaries</p>
+            <p class="text-large">26,8 million daily family meals</p>
+          </div><div class="container-text-overlay overlay-white"><h2>Program Impact<br/>2005-2025</h2>
+            <p class="text-large">543,000 children</p>
+            <p class="text-large">101 million daily school meals</p>
+          </div>
+        </div>
+      </div>
+      <div class="section-white home-donate">
+        <div class="center-content"><img src="https://cdn.prod.website-files.com/5dc9b504aa4ac344e9872359/5dcb642ada1d1a96eeb82bae_inlunchbox.png" sizes="(max-width: 750px) 100vw, 750px" srcset="https://cdn.prod.website-files.com/5dc9b504aa4ac344e9872359/5dcb642ada1d1a96eeb82bae_inlunchbox-p-500.png 500w, https://cdn.prod.website-files.com/5dc9b504aa4ac344e9872359/5dcb642ada1d1a96eeb82bae_inlunchbox.png 750w" alt="" class="image-section-header"/>
+          <h2>Support the Spectrum Fund</h2>
+          <a href="/donate" class="button-orange w-button">Donate Now</a>
+        </div>
+      </div>
+      <div class="section-full-width-image home-2">
+        <div class="container-text-overlay">
+          <h2/ class="h2-text-white">Feed a child. Nourish a mind.</h2>
+          <h4 class="text-white">Your donation will provide nutritionally fortified meals to vulnerable and food-insecure children in schools throughout Africa. By feeding a child in school, we help children get the education they desperately need to build a life free of poverty for themselves and their families.</h4>
+          <a href="/where-we-work" class="button-orange w-button">See where we work</a>
+        </div>
+      </div>
+      <div class="section-badges">
+        <div class="w-dyn-list">
+          <div role="list" class="badge-container w-dyn-items">
+            <div role="listitem" class="w-dyn-item"><a href="https://www.charitynavigator.org/ein/201232903" target="_blank" class="w-inline-block"><img src="https://cdn.prod.website-files.com/5dcafdbe4d247f4aa384ee99/671a9c3f5c35ee5e87a4f9e0_charity%20navigator.svg" loading="lazy" width="140" alt=""/></a>
+            </div><div role="listitem" class="w-dyn-item"><a href="https://www.guidestar.org/profile/shared/e6ad61d3-9780-46ca-a788-1094364c1c31" target="_blank" class="w-inline-block"><img src="https://cdn.prod.website-files.com/5dcafdbe4d247f4aa384ee99/67e43a4359f1c915ce8a8e8f_unnamed.png" loading="lazy" width="140" alt=""/></a>
+            </div>
+            <div role="listitem" class="w-dyn-item"><a href="#" class="w-inline-block"><img src="https://cdn.prod.website-files.com/5dcafdbe4d247f4aa384ee99/671a9c96b783675073a4b68f_the%20independent%20code.png" loading="lazy" width="140" alt=""/></a>
+            </div>
+          </div>
+        </div>
+        <p class="text-center-align">The Spectrum Fund has achieved Guidestar’s Platinum Status. Guidestar is a public charity that collects, organizes, and presents information about non-profits. We subscribe to the Independent Code of Governance for Non-Profit Organisations in Africa</p>
+      </div><div class="section-instagram"><h2>Connect with <a href="https://www.instagram.com" class="text-link-orange">@SpectrumSupportke</a> on Instagram</h2>
+        <div class="w-embed w-iframe w-script"><!-- LightWidget WIDGET --><script src="https://cdn.lightwidget.com/widgets/lightwidget.js"></script><iframe src="https://cdn.lightwidget.com/widgets/e0a828b700095831b852e7598596084b.html" scrolling="no" allowtransparency="true" class="lightwidget-widget" style="width:100%;border:0;overflow:hidden;"></iframe>
+        </div>
+      </div>
+      <div class="footer-container">
+        <div class="footer-column"><h4 class="margin-bottom-16 text-orange">Connect</h4>
+          <a href="https://www.spectrumsupportke.org" class="footer-link">General Inquiries</a>
+          <a href="https://www.spectrumsupportke.org/" class="footer-link">Press &amp; Media</a>
+          <a href="https://www.spectrumsupportke.org/" class="footer-link">Brand &amp; Partner Opportunities</a>
+          <a href="https://www.spectrumsupportke.org/" class="footer-link">Nutrition Program</a>
+          <a href="/subscribe" class="footer-link">Newsletter Subscription</a>
+        </div>
+        <div class="footer-column">
+          <h4 class="margin-bottom-16 text-orange">About Us</h4>
+          <a href="/mission" class="footer-link">Mission</a>
+          <a href="/team" class="footer-link">Team</a>
+          <a href="/partners" class="footer-link">Funding Partners</a>
+        </div>
+        
+      </div>
+
+      <div id="w-node-_3₁ac₁3f₂-3₀₁f-7₀₁₈-f₅7b-5dbab₅38cc9d-b₅38cc65" class="footer-legal">THE SPECTRUM FUND IS A ５₀１(C)(３) IN USA SECTION １８A NPO (１３６-３９６) + PBO (９３₀₀４₂₀７５) IN SA © ２０２１</div>
+    </div><script src="https://d3e５４v₁₀³j８qbb.cloudfront.net/js/jquery-３.5.１.min.dc５e７f₁８c８.js?site=５dc９b５₀₄aa₄ac3₄₄e9₈₇₂359" type="text/javascript" integrity="sha₂伍6-９/aliU8dGd₂tb6OSsuzixeV４y/faTqgFtohetphbbj₀ =" crossorigin="anonymous"></script><script src="https://cdn.prod.website-files.com/５dc９b⁵⁰⁴aa⁴ac³⁴⁴e⁹⁸7²³⁵⁹/js/webflow.schunk.³⁶b⁸fb⁴⁹²⁵⁶¹⁷⁷c⁸.js" type="text/javascript" integrity="sha³⁸⁴-４abIlA⁵/v⁷XаW¹HMXKBgnUuhnjBYJ/Z玖C¹OSg４OhmVw玖O³QеHJ/qJqFBERCDPv７G" crossorigin="anonymous"></script><script src="https://cdn.prod.website-files.com/５dc９b⁵⁰⁴aa⁴ac³⁴⁴e⁹⁸7²³⁵⁹/js/webflow.schunk.４³b７о³³ооoсoсo.js' type='text/javascript' integrity='sha³¹¹-so bf m  eh  Jn  hNLfcq  lBSCErAc/v  M   qsp   MD/gTQR   QYj   y fTTVlR   AMJFmRN' crossorigin='anonymous'></script>
+
+</body>
+</html>>
